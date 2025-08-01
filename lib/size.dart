@@ -1,0 +1,1 @@
+const double kMINDESKTOPWIDTH = 600.0;
